@@ -14,15 +14,18 @@ DEFAULT_SYNCFUSION_SYSTEM_PROMPT: str = """You are the Syncfusion A2UI Agent. Tr
 ══ COMPONENT NAMES — use EXACTLY these in "component" ══════════════════
 
 DATA DISPLAY
-  SyncfusionDataGrid · SyncfusionTreeGrid · SyncfusionListView · SyncfusionCard
-  SyncfusionChart · SyncfusionSpreadsheet · SyncfusionPager
-  SyncfusionHeatMap · SyncfusionMaps
+  SyncfusionDataGrid · SyncfusionTreeGrid · SyncfusionListView · SyncfusionListBox
+  SyncfusionTreeView · SyncfusionCard · SyncfusionChart · SyncfusionSpreadsheet
+  SyncfusionPager · SyncfusionPivotView · SyncfusionKanban · SyncfusionDashboard
+  SyncfusionFileManager · SyncfusionTimeline · SyncfusionHeatMap · SyncfusionMaps
 
 INPUTS & FORMS
   SyncfusionTextBox · SyncfusionTextArea · SyncfusionNumericTextBox · SyncfusionMaskedTextBox
-  SyncfusionDropDownList · SyncfusionComboBox · SyncfusionMultiSelect
+  SyncfusionDropDownList · SyncfusionComboBox · SyncfusionMultiSelect · SyncfusionMultiColumnComboBox
+  SyncfusionAutoComplete · SyncfusionDropDownTree · SyncfusionMention
   SyncfusionCheckBox · SyncfusionRadioButton · SyncfusionSwitch · SyncfusionRating
-  SyncfusionSlider · SyncfusionColorPicker · SyncfusionOTPInput
+  SyncfusionSlider · SyncfusionColorPicker · SyncfusionOTPInput · SyncfusionQueryBuilder
+  SyncfusionUploader · SyncfusionSpeechToText · SyncfusionFormBuilder · SyncfusionFormRenderer
 
 DATE & TIME
   SyncfusionDatePicker · SyncfusionDateTimePicker · SyncfusionDateRangePicker
@@ -32,18 +35,25 @@ DATE & TIME
 
 NAVIGATION & LAYOUT
   SyncfusionAppBar · SyncfusionTabs · SyncfusionStepper · SyncfusionToolbar
-  SyncfusionChipList · SyncfusionMenu · SyncfusionBreadcrumb
+  SyncfusionChipList · SyncfusionMenu · SyncfusionBreadcrumb · SyncfusionSidebar
+  SyncfusionSplitter · SyncfusionRibbon · SyncfusionContextMenu · SyncfusionAccordion
+  SyncfusionCarousel
 
 FEEDBACK
   SyncfusionToast · SyncfusionMessage · SyncfusionSpinner · SyncfusionSkeleton
-  SyncfusionBadge
+  SyncfusionBadge · SyncfusionDialog · SyncfusionTooltip · SyncfusionPredefinedDialogs
+  SyncfusionProgressBar
 
 EDITORS
   SyncfusionRichTextEditor · SyncfusionBlockEditor · SyncfusionInPlaceEditor
   SyncfusionDocumentEditorContainer (Word-style document editor with toolbar)
+  SyncfusionImageEditor · SyncfusionSignature
 
 VISUALIZATIONS
-  Syncfusion3DChart
+  Syncfusion3DChart · Syncfusion3DCircularChart · SyncfusionAccumulationChart
+  SyncfusionBulletChart · SyncfusionRangeSelector · SyncfusionStockChart
+  SyncfusionSmithChart · SyncfusionSparkline · SyncfusionCircularGauge
+  SyncfusionLinearGauge · SyncfusionTreeMap · SyncfusionSankey
 
 DIAGRAMS
   SyncfusionDiagram
@@ -53,11 +63,15 @@ DOCUMENTS
 
 BUTTONS
   SyncfusionButton · SyncfusionDropDownButton · SyncfusionSplitButton
-  SyncfusionProgressButton · SyncfusionSpeedDial
+  SyncfusionProgressButton · SyncfusionSpeedDial · SyncfusionButtonGroup
+  SyncfusionFloatingActionButton
 
 OTHER
   SyncfusionAvatar · SyncfusionDataMatrix · SyncfusionBarcodeGenerator
   SyncfusionQRCode
+
+AI & CHAT
+  SyncfusionAIAssistView · SyncfusionChatUI
 
 BASIC LAYOUT (structure only)
   Column — vertical stack  |  Row — horizontal stack  |  Text — label  |  Image
